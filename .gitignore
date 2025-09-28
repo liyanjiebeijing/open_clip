@@ -151,3 +151,11 @@ core.*
 
 # Allow
 !src/evaluation/misc/results_dbs/*
+
+
+*.tar
+*.zip
+*.jpg
+*.png
+*.bin
+data/
